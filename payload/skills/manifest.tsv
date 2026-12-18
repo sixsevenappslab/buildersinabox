@@ -1,0 +1,41 @@
+# BIAB skills manifest — which bundled skills install by default.
+# Format: <skill-dir-name>\t<core|optional>[\t<group>]
+#   core     → installed on every box during scaffold and synced on `biab update`.
+#   optional → shipped in the repo but NOT installed by default;
+#              the user opts in with `biab add <skill-or-group>`.
+#   group    → optional 3rd column grouping related skills (e.g. handover).
+# Override for testing/maintenance: BIB_INSTALL_SKILLS=all installs everything.
+backend-engineer	core
+code-review	core
+executive	core
+extend-yourself	core
+first-project	core
+morning-check	core
+product-marketing	core
+qa-testing	core
+second-project	core
+tutorial	core
+ui-ux-consultant	core
+ux-review	core
+welcome	core
+whats-ahead	core
+sdd-base	core
+sdd-coordinator	core
+sdd-docs	core
+sdd-growth	core
+sdd-qa	core
+sdd-spec-writer	core
+spec-implementer	core
+pr-review	core
+quota	core
+no-ai-slop	core
+incident	optional
+debugging	optional
+deploy-ops	optional
+spec-cleanup	optional
+agent-handover	optional	handover
+wrapup	optional	handover
+unwrap	optional	handover
+hotfix	optional
+fact-checker	optional
+verify-frontend-change	optional
